@@ -13,12 +13,6 @@ I'm an Oromo native speaker based in Addis Ababa, Ethiopia, with experience in M
 - Content Moderation
 - AI Evaluation
 
-## Professional Experience
-**Content Moderator — Majorel Ghana / Teleperformance**
-December 2023 – March 2026
-
-Reviewed text, images, videos, and advertisements for Meta platforms, applying content policies and safety standards.
-
 ## Languages
 - Oromo — Native
 - Amharic — Working proficiency

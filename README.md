@@ -21,6 +21,21 @@ I'm an Oromo native speaker based in Addis Ababa, Ethiopia, with experience in M
 ## Portfolio Website
 [View My Live Portfolio](https://binimuda.github.io/Biniam-Mekonnen-Portfolio/)
 
+## Built With
+- React 19 & Vite
+- Three.js, React Three Fiber & Drei (Interactive 3D Hero)
+- GSAP (`ScrollTrigger`) & Framer Motion
+- Custom Editorial CSS Design System
+
+## Local Development & Build
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+Deployment to GitHub Pages is automated via `.github/workflows/deploy.yml` on pushes to `main`.
+
 ## Contact
 - Email: biniamsamuel50@gmail.com
 - LinkedIn: https://www.linkedin.com/in/biniam-mekonnen-3248409b/

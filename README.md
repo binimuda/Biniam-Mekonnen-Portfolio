@@ -34,7 +34,6 @@ npm run dev
 npm run build
 ```
 
-Deployment to GitHub Pages is automated via `.github/workflows/deploy.yml` on pushes to `main`.
 
 ## Contact
 - Email: biniamsamuel50@gmail.com

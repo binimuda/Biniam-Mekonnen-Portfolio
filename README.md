@@ -36,6 +36,6 @@ npm run build
 
 
 ## Contact
-- Email: biniamsamuel50@gmail.com
+- Email: 
 - LinkedIn: https://www.linkedin.com/in/biniam-mekonnen-3248409b/
 - Location: Addis Ababa, Ethiopia
